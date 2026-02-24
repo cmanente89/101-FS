@@ -1,0 +1,8 @@
+[
+    { "id": 1, "nombre": "zapatilla", "precio": 2000, "categoria": "calzado" },
+    { "id": 2, "nombre": "zapato", "precio": 3000, "categoria": "calzado" },
+  { "id": 3, "nombre": "remera", "precio": 1000, "categoria": "ropa" },
+  { "id": 4, "nombre": "camisa", "precio": 1500, "categoria": "ropa" }
+
+    
+]
